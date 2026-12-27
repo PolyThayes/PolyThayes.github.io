@@ -16,7 +16,7 @@ const total = albums.reduce((n, a) => n + a.photos.length, 0);
   <section class="wrap page-head">
     <FramedTitle variant="baroque" title={intro?.data.title ?? 'Gallery'} plaque={`${albums.length} albums · ${total} photographs`} />
     {intro?.data.lede && <p class="lede" data-reveal="blur" style="--i:4">{intro.data.lede}</p>}
-    {Content && <div class="intro prose" data-reveal style="--i:5"><Content /></div>}
+    {Content && intro?.body?.trim() && <div class="intro prose" data-reveal style="--i:5"><Content /></div>}
   </section>
 
   <section class="wrap" aria-label="Contact sheet">

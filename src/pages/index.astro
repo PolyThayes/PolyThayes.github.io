@@ -47,15 +47,15 @@ const wallVideo = allEssays.find((e) => e.videoId);
     <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap hero-inner">
       <div class="hero-text">
-      <p class="eyebrow" data-reveal="fade">{site.eyebrow}</p>
+      {site.eyebrow && <p class="eyebrow" data-reveal="fade">{site.eyebrow}</p>}
       <h1>
         <span class="l1"><SplitText text={first} /></span>
         {rest.length > 0 && <span class="l2"><SplitText text={rest.join(' ')} offset={first.length} /></span>}
       </h1>
       {site.headline && <p class="headline" data-reveal="blur" style="--i:6">{site.headline}</p>}
       <div class="hero-cta" data-reveal style="--i:8">
-        <a class="btn btn--solid" href="/gallery/">Enter the gallery</a>
-        <a class="btn" href="/writing/">Read the writing</a>
+        <a class="btn btn--solid" href="/gallery/">Gallery</a>
+        <a class="btn" href="/writing/">Writing</a>
       </div>
       </div>
       <SalonWall photos={wallPhotos} quotes={wallQuotes} video={wallVideo} />

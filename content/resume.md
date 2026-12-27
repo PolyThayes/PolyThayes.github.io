@@ -1,7 +1,7 @@
 ---
 title: "Résumé"
 # The line under the title (optional).
-subtitle: "Finance, leadership & the arts"
+subtitle: "Finance, leadership & arts"
 # The word on the switch at the top of the Résumé page.
 label: "Professional"
 # The PDF in the  public/files  folder. A "Download PDF" button appears.

@@ -84,7 +84,8 @@ Beside your name, the home page hangs a small salon wall. It fills itself:
   which essays hang, move the `wall_quote:` line to another essay.
 - **The speech:** your newest video piece in Writing.
 
-The line above your name is `eyebrow:` in `site.yaml`.
+The line above your name is `eyebrow:` in `site.yaml`, and the sentence under
+it is `headline:`. Both are hidden while their quotation marks are empty.
 
 ## About page → `content/about.md`
 
