@@ -5,11 +5,11 @@
 
 name: "Nikhil Gupta"
 
-# The small line above your name on the home page.
-eyebrow: "Photographer · Actor · Writer"
+# The small line above your name on the home page. Empty quotes hide it.
+eyebrow: ""
 
-# The sentence under your name on the home page.
-headline: "I take photos. I act. I write."
+# The sentence under your name on the home page. Empty quotes hide it.
+headline: ""
 
 # Used by search engines and link previews.
 description: "Photographs, writing, and a bit about me."
